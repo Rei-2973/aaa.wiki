@@ -47,7 +47,7 @@
     </li>
     <li>
       <strong>Spotify:</strong>
-      <a href="https://open.spotify.com/user/317bwulsz633xbnjpeyednbbs73?si=a9ue8qooSRaRodedjqYxJw" target="_blank" style="color: #1db954;">Spotify プロフィール</a>
+      <a href="https://open.spotify.com/user/317bwulsz633xbnjpeyedrbbs73a?si=a9ue8qooSRar0dedjqYxJw target="_blank" style="color: #1db954;">Spotify プロフィール</a>
     </li>
     <li>
       <strong>Roblox:</strong>
