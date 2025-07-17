@@ -1,4 +1,4 @@
-<!-- 背景つき自己紹介ボックス -->
+
 <div style="
   background-image: url(
 ![image0](https://github.com/user-attachments/assets/6a72b4da-8d75-4479-a5f5-603dd100a515)
