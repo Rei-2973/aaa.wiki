@@ -51,7 +51,7 @@
     </li>
     <li>
       <strong>Roblox:</strong>
-      <a href="https://www.roblox.com/share?code=79d394580f3e6046b9e768a156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723" target="_blank" style="color: #00bcd4;">Roblox プロフィール</a>
+      <a href="https://www.roblox.com/share?code=79d394580f3e6046b9e76a8156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723 target="_blank" style="color: #00bcd4;">Roblox プロフィール</a>
     </li>
   </ul>
 </div>
