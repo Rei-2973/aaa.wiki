@@ -1,4 +1,4 @@
-![た](body {   background-image: url('https://example.com/background.jpg');   background-size: cover;   background-repeat: no-repeat;   background-attachment: fixed; })
+
 # 👋 自己紹介
 
 はろー！れいって呼んでください
