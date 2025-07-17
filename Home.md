@@ -29,6 +29,6 @@
     <li><strong>GitHub:</strong> <a href="https://github.com/Rei-2973" style="color: white;">https://github.com/Rei-2973</a></li>
     <li><strong>TikTok:</strong> <a href="https://www.tiktok.com/@tds7352?_t=ZS-8y4UL8khU16&_r=1" style="color: white;">@tds7352</a></li>
     <li><strong>Spotify:</strong> <a href="https://open.spotify.com/user/317bwulsz633xbnjpeyedrbbs73a?si=a9ue8qooSRar0dedjqYxJwstyle="color: white;">Spotify プロフィール</a></li>
-    <li><strong>Roblox:</strong> <a https://www.roblox.com/share?code=79d394580f3e6046b9e76a8156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723 style="color: white;">Roblox プロフィール</a></li>
+    <li><strong>Roblox:</strong> <a https://www.roblox.com/share?code=79d394580f3e6046b9e76a8156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723style="color: white;">Roblox プロフィール</a></li>
   </ul>
 </div>
