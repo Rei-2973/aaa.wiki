@@ -30,6 +30,7 @@
 
 - GitHub: https://github.com/Rei-2973
 - Tiktok: https://www.tiktok.com/@tds7352?_t=ZS-8y4UL8KhUl6&_r=1
+- Spotify: https://open.spotify.com/user/317bwulsz633xbnjpeyedrbbs73a?si=a9ue8qooSRar0dedjqYxJw
 
 
 
