@@ -1,4 +1,15 @@
+<div style="
+  background-image: url ![image0](https://github.com/user-attachments/assets/e6345a22-6eb9-4a28-aaf3-f11fd8159b06)
 
+  background-size: cover;
+  background-position: center;
+  padding: 40px;
+  border-radius: 10px;
+  color: white;
+">
+  <h1>👋 自己紹介</h1>
+  <p>はろー！れいって呼んでください</p>
+</div>
 # 👋 自己紹介
 
 はろー！れいって呼んでください
