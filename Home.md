@@ -1,6 +1,8 @@
 <!-- 背景つき自己紹介ボックス -->
 <div style="
-  background-image: url('https://github.com/ユーザー名/リポジトリ名/wiki/画像名.jpeg'); 
+  background-image: url(
+![image0](https://github.com/user-attachments/assets/6a72b4da-8d75-4479-a5f5-603dd100a515)
+); 
   background-size: cover;
   background-position: center;
   padding: 40px;
