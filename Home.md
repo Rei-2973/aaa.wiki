@@ -1,3 +1,4 @@
+![![背景画像](https://example.com/image.jpg)](https://example.com/image.jpg)
 # 👋 自己紹介
 
 はろー！れいって呼んでください
