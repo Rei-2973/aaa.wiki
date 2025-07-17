@@ -31,6 +31,7 @@
 - GitHub: https://github.com/Rei-2973
 - Tiktok: https://www.tiktok.com/@tds7352?_t=ZS-8y4UL8KhUl6&_r=1
 - Spotify: https://open.spotify.com/user/317bwulsz633xbnjpeyedrbbs73a?si=a9ue8qooSRar0dedjqYxJw
+- Roblox: https://www.roblox.com/share?code=79d394580f3e6046b9e76a8156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723
 
 
 
