@@ -6,6 +6,7 @@
   color: white;
   border-radius: 10px;
   margin-bottom: 30px;
+  raw=true
 ">
   <h2>👋 自己紹介</h2>
   <p>はろー！れいって呼んでください</p>
