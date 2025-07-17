@@ -1,6 +1,6 @@
 
 <div style="
-  background-image: url(![image0](https://github.com/user-attachments/assets/6c4a3faa-c3e7-46bf-962c-88979d0168fe))
+  background-image: url(![image0](https://github.com/user-attachments/assets/6c4a3faa-c3e7-46bf-962c-88979d0168fe)
   background-size: cover;
   background-position: center;
   padding: 40px;
