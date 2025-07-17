@@ -1,5 +1,10 @@
 body {
+  background-image: url(body {
   background-image: url('https://example.com/background.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+});
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
