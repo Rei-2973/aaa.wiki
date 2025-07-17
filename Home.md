@@ -1,24 +1,18 @@
 <div style="
-  background-image: url('https://github.com/user-attachments/assets/d26e33e2-ccc5-4c97-82b6-75a57129af28?raw=true');
+  background-image: url('https://raw.githubusercontent.com/Rei-2973/aaa/refs/heads/main/image0.jpg');
   background-size: cover;
   background-position: center;
   padding: 40px;
   color: white;
   border-radius: 10px;
-  margin-bottom: 30px;
-  raw=true
+  font-family: sans-serif;
 ">
   <h2>👋 自己紹介</h2>
   <p>はろー！れいって呼んでください</p>
-</div>
 
-<div style="padding: 20px; background-color: #1e1e1e; color: white; border-radius: 10px; margin-bottom: 30px;">
-  <h2>🧑‍🦱 プロフィール</h2>
-  <p>好きなもの？はゲーム、音楽、運動</p>
-  <p>誕生日は6/25で、MBTIはENFPです</p>
-</div>
+  <h2>🧑‍💼 プロフィール</h2>
+  <p>好きなもの？はゲーム、音楽、運動｜誕生日は6/25で、MBTIはENFPです</p>
 
-<div style="padding: 20px; background-color: #2b2b2b; color: white; border-radius: 10px; margin-bottom: 30px;">
   <h2>🎮 お気に入りのゲーム</h2>
   <ol>
     <li>Roblox</li>
@@ -26,33 +20,15 @@
     <li>UNDERTALE</li>
     <li>Mo4</li>
   </ol>
-</div>
 
-<div style="padding: 20px; background-color: #1e1e1e; color: white; border-radius: 10px; margin-bottom: 30px;">
   <h2>🚀 将来やりたいこと</h2>
-  <ul>
-    <li>継続するのが苦手な自分だけど、音楽とかイラストを上手に描ければいいなーっておもってます</li>
-  </ul>
-</div>
+  <p>継続するのが苦手な自分だけど、音楽とかイラストを上手に描ければいいなーっておもってます</p>
 
-<div style="padding: 20px; background-color: #2b2b2b; color: white; border-radius: 10px;">
-  <h2>📎 その他リンク</h2>
+  <h2>🔗 その他リンク</h2>
   <ul>
-    <li>
-      <strong>GitHub:</strong>
-      <a href="https://github.com/Rei-2973" target="_blank" style="color: #64b5f6;">https://github.com/Rei-2973</a>
-    </li>
-    <li>
-      <strong>TikTok:</strong>
-      <a href="https://www.tiktok.com/@tds7352?_t=ZS-8y4UL8kHU16&_r=1" target="_blank" style="color: #ff5fa2;">https://www.tiktok.com/@tds7352</a>
-    </li>
-    <li>
-      <strong>Spotify:</strong>
-      <a href="https://open.spotify.com/user/317bwulsz633xbnjpeyedrbbs73a?si=a9ue8qooSRar0dedjqYxJw target="_blank" style="color: #1db954;">Spotify プロフィール</a>
-    </li>
-    <li>
-      <strong>Roblox:</strong>
-      <a href="https://www.roblox.com/share?code=79d394580f3e6046b9e76a8156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723 target="_blank" style="color: #00bcd4;">Roblox プロフィール</a>
-    </li>
+    <li><strong>GitHub:</strong> <a href="https://github.com/Rei-2973" style="color: white;">https://github.com/Rei-2973</a></li>
+    <li><strong>TikTok:</strong> <a href="https://www.tiktok.com/@tds7352?_t=ZS-8y4UL8khU16&_r=1" style="color: white;">@tds7352</a></li>
+    <li><strong>Spotify:</strong> <a href="https://open.spotify.com/user/317bwulsz633xbnjpeyedrbbs73a?si=a9ue8qooSRar0dedjqYxJwstyle="color: white;">Spotify プロフィール</a></li>
+    <li><strong>Roblox:</strong> <a href="https://www.roblox.com/share?code=79d394580f3e6046b9676a8156b38e4f&type=Profile&source=ProfileShare&stamp=1752754583723" style="color: white;">Roblox プロフィール</a></li>
   </ul>
 </div>
