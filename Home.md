@@ -1,5 +1,5 @@
 <div style="
-  background-image: url ![image0](https://github.com/user-attachments/assets/e6345a22-6eb9-4a28-aaf3-f11fd8159b06)
+  background-image: url![image0](https://github.com/user-attachments/assets/e6345a22-6eb9-4a28-aaf3-f11fd8159b06)
 
   background-size: cover;
   background-position: center;
