@@ -1,6 +1,5 @@
-
 <div style="
-  background-image: url![image0](https://github.com/user-attachments/assets/6c4a3faa-c3e7-46bf-962c-88979d0168fe)
+  background-image: url('https://github.com/user-attachments/assets/d26e33e2-ccc5-4c97-82b6-75a57129af28');
   background-size: cover;
   background-position: center;
   padding: 40px;
@@ -8,6 +7,8 @@
   border-radius: 10px;
   margin-bottom: 30px;
 ">
+
+
   <h2>👋 自己紹介</h2>
   <p>はろー！れいって呼んでください</p>
 </div>
@@ -60,6 +61,7 @@
     </li>
   </ul>
 </div>
+
 
 
 
